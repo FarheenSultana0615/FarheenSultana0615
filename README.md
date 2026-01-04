@@ -144,17 +144,9 @@ const farheen = {
 
 ---
 
-## 📊 GitHub Stats
-
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=FarheenSultana0615&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=FarheenSultana0615&layout=compact&theme=radical)
-
----
-
 ### Quick Note
 
-This profile represents where I am right now—mid-transition from frontend to data engineering, still learning, still building. Not everything here is perfect. Some projects are messy. Some code could be cleaner.
+This profile represents where I am right now mid-transition from frontend to data engineering, still learning, still building. Not everything here is perfect. Some projects are messy. Some code could be cleaner.
 
 But it's real work, solving real problems, and that's worth more than a polished portfolio of tutorial projects.
 
