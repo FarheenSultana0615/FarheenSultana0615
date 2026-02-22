@@ -1,160 +1,98 @@
 # Hey, I'm Farheen 👋
 
-**BCA Final Year** | Hyderabad  
-**Currently:** Data Modeler at a startup  
-**Previously:** Web Developer who accidentally discovered a love for data systems
+**Final-year BCA student** at Osmania University (8.5 CGPA) · Hyderabad  
+**Currently:** Data Modeler & Software Engineer at a startup  
+**Previously:** Web developer 
 
 ---
 
-## The Short Version
+## The short version
 
-I was hired to build a simple 5-page website. I delivered a full React app with a chatbot, blogs, and SEO optimization. They offered me a data engineering role instead.
+I was hired to build a five-page website.
 
-Now I'm building schema mapping tools, connecting databases (Snowflake, Databricks), and learning that sometimes the best career moves are the ones you don't plan.
+I delivered a full React application with a chatbot, blog architecture, and SEO strategy. They didn't renew the contract they created a new role for me in data engineering.
+
+That's more or less how my career has worked so far. I show up for one thing, understand the actual problem, and build for that. Sometimes it means a six-month internship becomes eleven months. Sometimes it means learning Erwin at 11 PM because the data model needs to make sense before I can write the automation tool on top of it.
 
 ---
 
-## What I'm Working On
+## What I'm building right now
 
-**Right now:**
-- Building production-ready data tools (schema mappers, database connectors)
-- Modeling data with ERwin for enterprise projects
-- Preparing for AWS Solutions Architect certification
-- Writing about what I'm learning along the way
+**At Hiffai Tech Solutions:**
+- A Python-based STTM Document Automation Tool live and in production, not a prototype
+- Enterprise data models in Erwin across the full medallion pipeline (bronze → silver → gold)
+- Learning what it actually means to write code that other systems depend on
 
-**Side quests:**
+**On the side:**
+- AWS certification (in progress I keep finding new things I didn't know I didn't know)
+- Writing about what I'm learning at [Hashnode](https://hashnode.com/@FarheenSultana)
 - Mentoring students in web fundamentals
-- Contributing to projects that solve actual problems
-- Figuring out this whole "data engineering" thing one project at a time
 
 ---
 
-## Things I've Built With
+## Things I've built with
 
-**Languages & Frameworks:**  
-JavaScript • React • Python • SQL • HTML/CSS
-
-**Data & Backend:**  
-ERwin • Data Modeling • Database Design • API Integration • Snowflake • Databricks
-
-**Frontend & Tools:**  
-Vite • React • WordPress • Elementor • WooCommerce
-
-**Cloud & DevOps:**  
-AWS • Azure • Terraform • Docker • Git
-
-**Currently Learning:**  
-Advanced SQL patterns • Cloud architecture • Data pipeline design
+**Languages:** Python · JavaScript · TypeScript · SQL · HTML · CSS  
+**Frontend:** React · Vite · Three.js · Framer Motion · Zustand  
+**Data:** Erwin · Schema Design · Medallion Pipeline · Snowflake · Databricks  
+**Cloud & Tools:** AWS · Azure · Docker · Git · WordPress · WooCommerce  
+**Also:** SEO · Digital Marketing · Video Editing · QA Testing
 
 ---
 
-## Projects Worth Checking Out
+## Projects worth looking at
 
-### 🌐 The Website That Changed Everything
-**Stack:** React + Vite  
-**What happened:** Got hired to build 5 pages. Built a full application. Got offered a different job.  
+### 🌐 The website that changed my trajectory
+**[production-website-react-vite](https://github.com/FarheenSultana0615/production-website-react-vite)**  
+`React · TypeScript · Vite · SEO`
 
-**Features I'm proud of:**
-- Smart chatbot integration
-- Dynamic blog system
-- Actually responsive (not just "mobile-friendly")
-- SEO that doesn't suck
+Started as a basic web presence request. Became a full application with chatbot integration, dynamic blog system, and SEO architecture that went well beyond anything the client asked for.
 
-**What I learned:** Sometimes delivering more than asked isn't scope creep—it's showing what's possible.
-
-🔗 [View Project](https://github.com/FarheenSultana0615/production-website-react-vite) | 📝 [Read Case Study](https://hashnode.com/@FarheenSultana)
+Outcome: a freelance contract became a full-time data engineering job.  
+Lesson: understanding the *why* behind a request is worth more than executing the *what* quickly.
 
 ---
 
-### 🗄️ Schema Mapping Tool
-**Stack:** React + Python + Database APIs  
-**Status:** In production  
+### 🖥️ FarheenOS — Interactive Portfolio
+`React · TypeScript · Three.js · Zustand · Framer Motion`
 
-**What it does:** Helps teams map data schemas and connect to their databases without writing boilerplate code.
-
-**Why it matters:** First time building something people actually depend on daily. Different pressure. Better learning.
+An OS-themed portfolio with a 3D museum, a hidden terminal easter egg, and a dynamic wallpaper system. Built mostly to learn Three.js properly. The easter egg is there if you find it.
 
 ---
 
-### 📝 Portfolio v2.0
-**Stack:** React + Vite + Way Too Much CSS  
+### 🔬 Network Intrusion Detection System
+`Python · Scikit-learn · ANN · NSL-KDD dataset`
 
-The usual portfolio stuff, but I actually use it. Live site that's also my GitHub homepage.
-
-🔗 [View Live Site](https://farheensultana-portfolio.netlify.app)
+Compared SVM and ANN models. ANN hit 98.46% accuracy after preprocessing and hyperparameter tuning. My first real project where the quality of data preparation mattered more than the model choice.
 
 ---
 
-## Some Things I Believe
+### ⚙️ STTM Document Automation Tool *(in production)*
+`Python · Cloud integration`
 
-- Good documentation is underrated
-- "Just enough" design beats over-engineering
-- The best way to learn is to build something real
-- Extending a 6-month internship to 11 months taught me more than any bootcamp could
-- Coffee is optional. Deadlines are not.
+Being built at Hiffai Tech Solutions. Automates end-to-end processing of enterprise STTM documents at scale. The main thing I've learned building this: designing for edge cases takes longer than building the happy path, and it's the only part that matters in production.
 
 ---
 
-## What People Say I'm Good At
+## A few things that are true
 
-- Taking vague requirements and turning them into actual products
-- Asking the right questions before writing code
-- Explaining technical concepts without making people's eyes glaze over
-- Debugging things at 2 AM (not by choice)
-
----
-
-## Beyond Code
-
-When I'm not staring at databases or React components:
-- Writing technical articles on [Hashnode](https://hashnode.com/@FarheenSultana)
-- Tutoring students in web development basics
-- Maintaining an 8.5 CGPA (Osmania University)
-- Collecting certifications like Pokémon cards (McKinsey Forward, Deloitte Forage, AWS prep)
+- Good documentation is almost always the thing that gets skipped and always the thing that's missed
+- I extended a six-month internship to eleven months by asking questions no one had asked yet
+- The best career advice I've received came from realising that "I'll figure it out" is a complete plan
+- McKinsey Forward taught me frameworks for thinking I was already doing but couldn't articulate
+- Biryani and deadlines are both non-negotiable
 
 ---
 
-## Let's Connect
+## Let's connect
 
-I'm always interested in talking about:
-- Data engineering and cloud architecture
-- Career transitions in tech
-- How you *actually* build production systems
-- Good coffee & biryani recommendations in Hyderabad
+I'm usually interested in talking about data architecture, how products actually get built, career transitions in tech, or what you're working on.
 
-**Find me:**  
-📧 farheensultana0615@gmail.com  
+📧 [farheensultana0615@gmail.com](mailto:farheensultana0615@gmail.com)  
 💼 [LinkedIn](https://www.linkedin.com/in/farheen-sultana-54723a254/)  
 ✍️ [Blog](https://hashnode.com/@FarheenSultana)  
 🌐 [Portfolio](https://farheensultana-portfolio.netlify.app)
 
 ---
 
-## Current Status
-```javascript
-const farheen = {
-  location: "Hyderabad, India",
-  education: "BCA Final Year @ Osmania University",
-  lookingFor: "MS in Information Systems opportunities",
-  currentlyLearning: ["AWS", "Azure", "Advanced Data Modeling"],
-  askMeAbout: ["React", "Data Engineering", "Career Pivots"],
-  funFact: "I've built more landing pages than I've landed on airports"
-};
-```
-
----
-
-### Quick Note
-
-This profile represents where I am right now mid-transition from frontend to data engineering, still learning, still building. Not everything here is perfect. Some projects are messy. Some code could be cleaner.
-
-But it's real work, solving real problems, and that's worth more than a polished portfolio of tutorial projects.
-
-If you're working on something interesting, especially in data engineering or cloud infrastructure, I'd love to hear about it.
-
----
-
-*Last updated: January 2026*  
-*Currently listening to: Whatever helps me focus*  
-*Status: Probably debugging something*
-```
+*Last updated: February 2026 · Currently: debugging something, probably*
