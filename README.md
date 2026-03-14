@@ -1,98 +1,67 @@
-# Hey, I'm Farheen 👋
+<h1 align="center">Hi 👋, I'm Farheen Sultana</h1>
+<h3 align="center">Data Modeler and software engineer · BCA Final Year · AWS and ML Enthusiast 🎓</h3>
 
-**Final-year BCA student** at Osmania University (8.5 CGPA) · Hyderabad  
-**Currently:** Data Modeler & Software Engineer at a startup  
-**Previously:** Web developer 
-
----
-
-## The short version
-
-I was hired to build a five-page website.
-
-I delivered a full React application with a chatbot, blog architecture, and SEO strategy. They didn't renew the contract they created a new role for me in data engineering.
-
-That's more or less how my career has worked so far. I show up for one thing, understand the actual problem, and build for that. Sometimes it means a six-month internship becomes eleven months. Sometimes it means learning Erwin at 11 PM because the data model needs to make sense before I can write the automation tool on top of it.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6A5ACD&center=true&vMultiline=false&width=600&lines=Got+hired+to+build+5+pages...;Delivered+a+full+React+app+instead+%F0%9F%9A%80;Now+building+data+pipelines+%26+schema+tools;Aspiring+for+MS+in+Information+Systems+%F0%9F%8E%93" alt="Typing SVG" />
+</p>
 
 ---
 
-## What I'm building right now
-
-**At Hiffai Tech Solutions:**
-- A Python-based STTM Document Automation Tool live and in production, not a prototype
-- Enterprise data models in Erwin across the full medallion pipeline (bronze → silver → gold)
-- Learning what it actually means to write code that other systems depend on
-
-**On the side:**
-- AWS certification (in progress I keep finding new things I didn't know I didn't know)
-- Writing about what I'm learning at [Hashnode](https://hashnode.com/@FarheenSultana)
-- Mentoring students in web fundamentals
+- 🔭 Currently building **schema mapping tools & database connectors** at a startup  
+- 🌱 Learning **AWS Solutions Architect · Azure · Advanced Data Modeling**  
+- 🎯 Actively preparing for **MS in Information Systems (Fall 2026)**  
+- ✍️ I write about what I learn → [Hashnode](https://hashnode.com/@FarheenSultana)  
+- 💬 Ask me about **React · Data Engineering · Career Pivots**  
+- ⚡ Fun fact: *I've built more landing pages than I've landed at airports*
 
 ---
 
-## Things I've built with
+### 🛠️ Languages & Tools
 
-**Languages:** Python · JavaScript · TypeScript · SQL · HTML · CSS  
-**Frontend:** React · Vite · Three.js · Framer Motion · Zustand  
-**Data:** Erwin · Schema Design · Medallion Pipeline · Snowflake · Databricks  
-**Cloud & Tools:** AWS · Azure · Docker · Git · WordPress · WooCommerce  
-**Also:** SEO · Digital Marketing · Video Editing · QA Testing
-
----
-
-## Projects worth looking at
-
-### 🌐 The website that changed my trajectory
-**[production-website-react-vite](https://github.com/FarheenSultana0615/production-website-react-vite)**  
-`React · TypeScript · Vite · SEO`
-
-Started as a basic web presence request. Became a full application with chatbot integration, dynamic blog system, and SEO architecture that went well beyond anything the client asked for.
-
-Outcome: a freelance contract became a full-time data engineering job.  
-Lesson: understanding the *why* behind a request is worth more than executing the *what* quickly.
+<p align="left">
+  <a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>&nbsp;
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/></a>&nbsp;
+  <a href="https://reactjs.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/></a>&nbsp;
+  <a href="https://www.w3.org/html/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/></a>&nbsp;
+  <a href="https://www.w3schools.com/css/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/></a>&nbsp;
+  <a href="https://www.mysql.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/></a>&nbsp;
+  <a href="https://git-scm.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></a>&nbsp;
+  <a href="https://aws.amazon.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/></a>&nbsp;
+  <a href="https://www.docker.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/></a>&nbsp;
+  <a href="https://vitejs.dev/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vite/vite-original.svg" alt="vite" width="40" height="40"/></a>
+</p>
 
 ---
 
-### 🖥️ FarheenOS — Interactive Portfolio
-`React · TypeScript · Three.js · Zustand · Framer Motion`
+### 📊 GitHub Stats
 
-An OS-themed portfolio with a 3D museum, a hidden terminal easter egg, and a dynamic wallpaper system. Built mostly to learn Three.js properly. The easter egg is there if you find it.
-
----
-
-### 🔬 Network Intrusion Detection System
-`Python · Scikit-learn · ANN · NSL-KDD dataset`
-
-Compared SVM and ANN models. ANN hit 98.46% accuracy after preprocessing and hyperparameter tuning. My first real project where the quality of data preparation mattered more than the model choice.
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=FarheenSultana0615&show_icons=true&theme=tokyonight&hide_border=true" alt="Farheen's GitHub stats" />
+  &nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FarheenSultana0615&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
 
 ---
 
-### ⚙️ STTM Document Automation Tool *(in production)*
-`Python · Cloud integration`
+### 🤝 Connect with me
 
-Being built at Hiffai Tech Solutions. Automates end-to-end processing of enterprise STTM documents at scale. The main thing I've learned building this: designing for edge cases takes longer than building the happy path, and it's the only part that matters in production.
-
----
-
-## A few things that are true
-
-- Good documentation is almost always the thing that gets skipped and always the thing that's missed
-- I extended a six-month internship to eleven months by asking questions no one had asked yet
-- The best career advice I've received came from realising that "I'll figure it out" is a complete plan
-- McKinsey Forward taught me frameworks for thinking I was already doing but couldn't articulate
-- Biryani and deadlines are both non-negotiable
-
----
-
-## Let's connect
-
-I'm usually interested in talking about data architecture, how products actually get built, career transitions in tech, or what you're working on.
-
-📧 [farheensultana0615@gmail.com](mailto:farheensultana0615@gmail.com)  
-💼 [LinkedIn](https://www.linkedin.com/in/farheen-sultana-54723a254/)  
-✍️ [Blog](https://hashnode.com/@FarheenSultana)  
-🌐 [Portfolio](https://farheensultana-portfolio.netlify.app)
+<p align="left">
+  <a href="https://www.linkedin.com/in/farheen-sultana-54723a254/" target="_blank">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
+  </a>
+  <a href="https://hashnode.com/@FarheenSultana" target="_blank">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hashnode.svg" alt="Hashnode" height="30" width="40" />
+  </a>
+  <a href="mailto:farheensultana0615@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" height="28"/>
+  </a>
+  <a href="https://farheensultana-portfolio.netlify.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-6A5ACD?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" height="28"/>
+  </a>
+</p>
 
 ---
 
-*Last updated: February 2026 · Currently: debugging something, probably*
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=FarheenSultana0615&label=Profile%20views&color=6A5ACD&style=flat" alt="profile views" />
+</p>
