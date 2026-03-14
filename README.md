@@ -2,14 +2,13 @@
 <h3 align="center">Data Modeler and software engineer · BCA Final Year · AWS and ML Enthusiast 🎓</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6A5ACD&center=true&vMultiline=false&width=600&lines=Got+hired+to+build+5+pages...;Delivered+a+full+React+app+instead+%F0%9F%9A%80;Now+building+data+pipelines+%26+schema+tools;Aspiring+for+MS+in+Information+Systems+%F0%9F%8E%93" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6A5ACD&center=true&vMultiline=false&width=600&lines=Got+hired+to+build+5+pages...;Delivered+a+full+React+app+instead+%F0%9F%9A%80;Now+building+data+pipelines+%26+schema+tools;+%F0%9F%8E%93" alt="Typing SVG" />
 </p>
 
 ---
 
 - 🔭 Currently building **schema mapping tools & database connectors** at a startup  
-- 🌱 Learning **AWS Solutions Architect · Azure · Advanced Data Modeling**  
-- 🎯 Actively preparing for **MS in Information Systems (Fall 2026)**  
+- 🌱 Learning **AWS ML Engineering · Azure · Advanced Data Modeling**  
 - ✍️ I write about what I learn → [Hashnode](https://hashnode.com/@FarheenSultana)  
 - 💬 Ask me about **React · Data Engineering · Career Pivots**  
 - ⚡ Fun fact: *I've built more landing pages than I've landed at airports*
