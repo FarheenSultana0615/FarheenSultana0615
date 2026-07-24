@@ -15,7 +15,7 @@ Currently a **Data Modeler & Analytics Engineer at Hiffai Tech Solutions**, work
 ### 📌 Featured Project
 
 **[Healthcare Governance Pipeline](https://github.com/FarheenSultana0615/healthcare-governance-pipeline)**
-End-to-end Bronze→Silver→Gold pipeline combining WHO Global Health Observatory data (180+ countries) with NDAP India disease incidence datasets. 8 dbt models, 31 automated tests (not_null, unique, accepted_values, referential integrity) — all passing, with GitHub Actions CI/CD running on every push. Solved systematic state name corruption across 34 states, grain mismatches, and schema alignment between two independent government sources.
+End-to-end Bronze→Silver→Gold pipeline combining WHO Global Health Observatory data (180+ countries) with NDAP India disease incidence datasets. 8 dbt models, 31 automated tests (not_null, unique, accepted_values, referential integrity) — all passing, with GitHub Actions CI/CD running on every push. Solved systematic state name corruption across 36 states, grain mismatches, and schema alignment between two independent government sources.
 
 ---
 
